@@ -1,0 +1,75 @@
+body{
+   font-family: "roboto", serif;
+   text-align: center;
+   margin: auto;
+   background-color: black;
+}
+
+.box1{
+    color: white;
+    background-color: rgb(46, 43, 43);
+    border: 2px solid white;
+    height: 390px;
+    margin: auto;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    /* border-radius: 5%; */
+    margin-top: 2rem ;
+    /* justify-content: center; */
+    text-align: center;
+
+}
+a{
+    margin-top: 2rem;
+}
+input{
+    border-color: white;
+    background-color: rgb(46, 43, 43);
+    box-shadow: 2px 2px 10px "green";
+}
+span{
+    justify-content: center;
+    text-align: center;
+    padding: 0.2rem;
+    margin: 0.2rem;
+}
+span label{
+    color:"white";
+}
+input{
+    color: white;
+}
+.box1 button{
+    line-height: 1rem;
+
+    background-color: white;
+    color: black;
+    border-radius: 5rem;
+    padding: 0.1rem;
+    /* margin-right: 0.2rem; */
+    height: 2rem;
+    width: 5rem;
+    justify-content: center;
+    text-align: center;
+    margin-left: 3rem;
+}
+.box1 h1{
+    margin: 1rem;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.box2{
+    color: white;
+    background-color: rgb(46, 43, 43);
+    justify-content: center;
+    text-align: center;
+    margin-top: 2rem ;
+    border: 2px solid white;
+    height: 60px;
+    margin: auto;
+    width: 400px;
+    padding: 1rem 1rem 1rem 1rem;
+
+}
